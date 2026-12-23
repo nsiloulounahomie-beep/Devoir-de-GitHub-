@@ -8,7 +8,7 @@ int main()
     int score = 0;
 
     std::cout << "=== Quiz de culture generale ===\n\n";
-    std::cout << "Combien font 6 x 7 ?\nTa reponse : ";
+    std::cout << "1. Combien font 6 x 7 ?\nTa reponse : ";
     std::cin >> reponse;
 
     if (reponse == 42)
@@ -21,6 +21,60 @@ int main()
         std::cout << "La bonne reponse etait 42.\n";
     }
 
-    std::cout << "\nTon score : " << score << " / 1\n";
+    std::cout << "\n2. Quelle est la capitale de la Republique du Congo ?\n";
+    std::cout << "1. Kinshasa  2. Brazzaville  3. Libreville\nTa reponse (1, 2 ou 3) : ";
+    std::cin >> reponse;
+
+    if (reponse == 2)
+    {
+        std::cout << "Bonne reponse !\n";
+        score++;
+    }
+    else
+    {
+        std::cout << "La bonne reponse etait 2 (Brazzaville).\n";
+    }
+
+    std::cout << "\n3. Quelle est la plus grande planete du systeme solaire ?\n";
+    std::cout << "1. Mars  2. Jupiter  3. Venus\nTa reponse (1, 2 ou 3) : ";
+    std::cin >> reponse;
+
+    if (reponse == 2)
+    {
+        std::cout << "Bonne reponse !\n";
+        score++;
+    }
+    else
+    {
+        std::cout << "La bonne reponse etait 2 (Jupiter).\n";
+    }
+
+    std::cout << "\n4. Combien de bits contient un octet ?\nTa reponse : ";
+    std::cin >> reponse;
+
+    if (reponse == 8)
+    {
+        std::cout << "Bonne reponse !\n";
+        score++;
+    }
+    else
+    {
+        std::cout << "La bonne reponse etait 8.\n";
+    }
+
+    std::cout << "\n5. A quelle temperature l'eau bout-elle au niveau de la mer (en degres C) ?\nTa reponse : ";
+    std::cin >> reponse;
+
+    if (reponse == 100)
+    {
+        std::cout << "Bonne reponse !\n";
+        score++;
+    }
+    else
+    {
+        std::cout << "La bonne reponse etait 100 degres C.\n";
+    }
+
+    std::cout << "\nTon score : " << score << " / 5\n";
     return 0;
 }
