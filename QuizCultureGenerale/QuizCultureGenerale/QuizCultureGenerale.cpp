@@ -74,7 +74,19 @@ int main()
     {
         std::cout << "La bonne reponse etait 100 degres C.\n";
     }
+std::cout << "\n6. Combien de continents compte le modele a 7 continents ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
 
-    std::cout << "\nTon score : " << score << " / 5\n";
-    return 0;
+if (reponse == 7)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 7.\n";
+}
+std::cout << "\nTon score : " << score << " / 6\n";
+return 0;
 }
