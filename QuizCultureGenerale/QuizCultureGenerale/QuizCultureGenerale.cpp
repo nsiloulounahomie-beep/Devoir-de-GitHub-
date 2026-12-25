@@ -87,6 +87,19 @@ else
 {
     std::cout << "La bonne reponse etait 7.\n";
 }
-std::cout << "\nTon score : " << score << " / 6\n";
+std::cout << "\n7. Combien de jours compte une annee non bissextile ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 365)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 365.\n";
+}
+std::cout << "\nTon score : " << score << " / 7\n";
 return 0;
 }
