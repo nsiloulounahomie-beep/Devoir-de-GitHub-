@@ -126,6 +126,19 @@ else
 {
     std::cout << "La bonne reponse etait 6.\n";
 }
-std::cout << "\nTon score : " << score << " / 9\n";
+std::cout << "\n10. Combien font 9 x 9 ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 81)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 81.\n";
+}
+std::cout << "\nTon score : " << score << " / 10\n";
 return 0;
 }
