@@ -100,6 +100,19 @@ else
 {
     std::cout << "La bonne reponse etait 365.\n";
 }
-std::cout << "\nTon score : " << score << " / 7\n";
+std::cout << "\n8. Combien de planetes compte le systeme solaire ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 8)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 8.\n";
+}
+std::cout << "\nTon score : " << score << " / 8\n";
 return 0;
 }
