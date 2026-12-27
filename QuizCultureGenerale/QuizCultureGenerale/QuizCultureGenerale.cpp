@@ -113,6 +113,19 @@ else
 {
     std::cout << "La bonne reponse etait 8.\n";
 }
-std::cout << "\nTon score : " << score << " / 8\n";
+std::cout << "\n9. Combien de cotes a un hexagone ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 6)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 6.\n";
+}
+std::cout << "\nTon score : " << score << " / 9\n";
 return 0;
 }
