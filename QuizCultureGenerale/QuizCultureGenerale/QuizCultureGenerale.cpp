@@ -178,6 +178,19 @@ else
 {
     std::cout << "La bonne reponse etait 26.\n";
 }
-std::cout << "\nTon score : " << score << " / 13\n";
+std::cout << "\n14. Combien de mois compte une annee ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 12)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 12.\n";
+}
+std::cout << "\nTon score : " << score << " / 14\n";
 return 0;
 }
