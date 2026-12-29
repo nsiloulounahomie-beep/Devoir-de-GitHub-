@@ -165,6 +165,19 @@ else
 {
     std::cout << "La bonne reponse etait 11.\n";
 }
-std::cout << "\nTon score : " << score << " / 12\n";
+std::cout << "\n13. Combien de lettres compte l'alphabet francais ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 26)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 26.\n";
+}
+std::cout << "\nTon score : " << score << " / 13\n";
 return 0;
 }
