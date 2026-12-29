@@ -152,6 +152,19 @@ else
 {
     std::cout << "La bonne reponse etait 60.\n";
 }
-std::cout << "\nTon score : " << score << " / 11\n";
+std::cout << "\n12. Combien de joueurs compte une equipe de football sur le terrain ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 11)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 11.\n";
+}
+std::cout << "\nTon score : " << score << " / 12\n";
 return 0;
 }
