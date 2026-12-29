@@ -191,6 +191,20 @@ else
 {
     std::cout << "La bonne reponse etait 12.\n";
 }
-std::cout << "\nTon score : " << score << " / 14\n";
+std::cout << "\n15. Quelle est la capitale du Gabon ?\n";
+std::cout << "1. Libreville  2. Brazzaville  3. Dakar\n";
+std::cout << "Ta reponse (1, 2 ou 3) : ";
+std::cin >> reponse;
+
+if (reponse == 1)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 1 (Libreville).\n";
+}
+std::cout << "\nTon score : " << score << " / 15\n";
 return 0;
 }
