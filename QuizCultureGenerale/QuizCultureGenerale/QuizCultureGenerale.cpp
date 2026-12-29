@@ -139,6 +139,19 @@ else
 {
     std::cout << "La bonne reponse etait 81.\n";
 }
-std::cout << "\nTon score : " << score << " / 10\n";
+std::cout << "\n11. Combien de minutes compte une heure ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 60)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 60.\n";
+}
+std::cout << "\nTon score : " << score << " / 11\n";
 return 0;
 }
