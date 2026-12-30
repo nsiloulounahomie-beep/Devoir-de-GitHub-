@@ -205,6 +205,19 @@ else
 {
     std::cout << "La bonne reponse etait 1 (Libreville).\n";
 }
-std::cout << "\nTon score : " << score << " / 15\n";
+std::cout << "\n16. Combien de jours compte une semaine ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 7)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 7.\n";
+}
+std::cout << "\nTon score : " << score << " / 16\n";
 return 0;
 }
