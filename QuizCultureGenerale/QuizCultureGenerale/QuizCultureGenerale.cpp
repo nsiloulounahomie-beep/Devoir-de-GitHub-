@@ -218,6 +218,19 @@ else
 {
     std::cout << "La bonne reponse etait 7.\n";
 }
-std::cout << "\nTon score : " << score << " / 16\n";
+std::cout << "\n17. Combien de secondes compte une minute ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 60)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 60.\n";
+}
+std::cout << "\nTon score : " << score << " / 17\n";
 return 0;
 }
