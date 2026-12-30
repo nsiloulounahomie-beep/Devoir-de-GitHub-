@@ -231,6 +231,19 @@ else
 {
     std::cout << "La bonne reponse etait 60.\n";
 }
-std::cout << "\nTon score : " << score << " / 17\n";
+std::cout << "\n18. Combien de roues a un tricycle ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 3)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 3.\n";
+}
+std::cout << "\nTon score : " << score << " / 18\n";
 return 0;
 }
