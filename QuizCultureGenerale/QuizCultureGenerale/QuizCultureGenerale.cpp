@@ -270,6 +270,19 @@ else
 {
     std::cout << "La bonne reponse etait 366.\n";
 }
-std::cout << "\nTon score : " << score << " / 20\n";
+std::cout << "\n21. Combien de cotes a un pentagone ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 5)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 5.\n";
+}
+std::cout << "\nTon score : " << score << " / 21\n";
 return 0;
 }
