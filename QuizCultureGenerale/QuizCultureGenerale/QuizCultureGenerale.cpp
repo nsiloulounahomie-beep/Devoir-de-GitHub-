@@ -283,6 +283,19 @@ else
 {
     std::cout << "La bonne reponse etait 5.\n";
 }
-std::cout << "\nTon score : " << score << " / 21\n";
+std::cout << "\n22. Combien de pattes a une araignee ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 8)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 8.\n";
+}
+std::cout << "\nTon score : " << score << " / 22\n";
 return 0;
 }
