@@ -296,6 +296,19 @@ else
 {
     std::cout << "La bonne reponse etait 8.\n";
 }
-std::cout << "\nTon score : " << score << " / 22\n";
+std::cout << "\n24. Combien de minutes compte une demi-heure ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 30)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 30.\n";
+}
+std::cout << "\nTon score : " << score << " / 23\n";
 return 0;
 }
