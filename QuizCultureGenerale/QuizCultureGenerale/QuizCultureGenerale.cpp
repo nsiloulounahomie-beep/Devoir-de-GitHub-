@@ -309,6 +309,19 @@ else
 {
     std::cout << "La bonne reponse etait 30.\n";
 }
-std::cout << "\nTon score : " << score << " / 23\n";
+std::cout << "\n23. Combien de cordes a une guitare classique standard ?\n";
+std::cout << "Ta reponse : ";
+std::cin >> reponse;
+
+if (reponse == 6)
+{
+    std::cout << "Bonne reponse !\n";
+    score++;
+}
+else
+{
+    std::cout << "La bonne reponse etait 6.\n";
+}
+std::cout << "\nTon score : " << score << " / 24\n";
 return 0;
 }
